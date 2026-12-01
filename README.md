@@ -9,6 +9,7 @@ Bongsu Jung<sup>1</sup> &nbsp;&nbsp; Donghee Kim<sup>2</sup> &nbsp;&nbsp; Wooil 
 Incheon National University, Republic of Korea
 
 <img src="https://img.shields.io/badge/NeurIPS-2026-brightgreen">
+<a href="https://arxiv.org/abs/2611.37187"><img src="https://img.shields.io/badge/arXiv-2611.37187-b31b1b.svg"></a>
 <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue.svg"></a>
 
 </div>
@@ -16,7 +17,7 @@ Incheon National University, Republic of Korea
 <p align="center"><img src="assets/overview.png" width="95%"></p>
 
 This repository contains the official PyTorch code of **Clustering-Free End-to-End Spoof
-Diarization with Encoder-Decoder Attractors** (NeurIPS 2026).
+Diarization with Encoder-Decoder Attractors** (NeurIPS 2026, [arXiv:2611.37187](https://arxiv.org/abs/2611.37187)).
 
 ## Results
 
